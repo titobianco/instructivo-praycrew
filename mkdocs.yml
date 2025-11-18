@@ -59,3 +59,53 @@ nav:
       - Lista de mis amigos: lista-amigos.md
       - Solicitudes de amistad: solicitudes-amistad.md
 
+  - English:
+      - Home: index-en.md  
+      - Sign up:
+          - Sign up with Android: registro-android-en.md
+          - Sign up with Apple: registro-apple-en.md
+      - Verify account: validar-cuenta-en.md
+      - Sign in:
+        - Sign in with Username and Password: login-usuario-clave-en.md
+        - Sign in with Google: login-google-en.md
+      - My List: mi-lista-en.md
+      - Metrics:
+          - Personal Metrics: metricas-personales-en.md
+          - Metrics shared with me: metricas-compartido-en.md
+      - Prayer Groups:
+          - Groups list: lista-grupos-en.md
+          - Group prayers list: lista-oraciones-grupo-en.md
+          - Group reminders: recordando-grupo-en.md
+          - Group Metrics: metricas-grupo-en.md
+          - Add prayer to group: agregar-oracion-grupo-en.md
+          - Invite members: invitar-miembros-en.md
+          - Members and roles: miembros-roles-en.md
+          - Membership requests: solicitudes-membresia-en.md
+          - Settings: configuracion-grupo-en.md
+          - Share QR: qr-compartir-en.md
+      - New group (4 steps): nuevo-grupo-en.md
+      - Reminders:
+          - Reminders by month: recordando-mes-en.md
+          - Full year remi
+          nders: recordando-anio-en.md
+      - View Prayer:
+          - Pray: orar-en.md
+          - List of people who prayed: lista-personas-orado-en.md
+          - Comment: comentar-en.md
+          - Reply: responder-en.md
+          - Update: update-en.md
+          - God's answer: respuesta-dios-en.md
+          - Like comment: like-comentario-en.md
+      - Chat:
+          - Group chat: chat-grupo-en.md
+          - Friends chat: chat-amigos-en.md
+      - QR Codes:
+          - Personal QR: qr-personal-en.md
+          - Group QR: qr-grupo-en.md
+      - More Menu: menu-mas-en.md
+      - Notifications: notificaciones-en.md
+      - Guided Prayer: oracion-guiada-en.md
+      - Friends:
+          - My friends list: lista-amigos-en.md
+          - Friend requests: solicitudes-amistad-en.md
+

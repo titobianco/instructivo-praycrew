@@ -51,7 +51,7 @@ Accesos útiles después de crear el grupo:
 ---
 
 ## Capturas de pantalla
-> Sube las imágenes a `docs/img/` con estos nombres o indícame otros y ajusto las rutas.
+> Sube las imágenes a `docs/img/` con estos nombres.
 
 - ![Paso 1 – Datos básicos](img/nuevo-grupo-paso1.jpg)
 - ![Paso 2 – Imagen](img/nuevo-grupo-paso2.jpg)
